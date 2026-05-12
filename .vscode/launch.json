@@ -1,0 +1,133 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Saa01HelloWorldApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa01HelloWorldApplication",
+            "projectName": "SAA-01HelloWorld"
+        },
+        {
+            "type": "java",
+            "name": "Saa02OllamaApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa02OllamaApplication",
+            "projectName": "SAA-02Ollama"
+        },
+        {
+            "type": "java",
+            "name": "Saa03ChatModelChatClientApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa03ChatModelChatClientApplication",
+            "projectName": "SAA-03ChatModelChatClient"
+        },
+        {
+            "type": "java",
+            "name": "Saa04StreamingOutputApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa04StreamingOutputApplication",
+            "projectName": "SAA-04StreamingOutput"
+        },
+        {
+            "type": "java",
+            "name": "Saa05PromptApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa05PromptApplication",
+            "projectName": "SAA-05Prompt"
+        },
+        {
+            "type": "java",
+            "name": "Saa06PromptTemplateApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa06PromptTemplateApplication",
+            "projectName": "SAA-06PromptTemplate"
+        },
+        {
+            "type": "java",
+            "name": "Saa07StructuredOutputApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa07StructuredOutputApplication",
+            "projectName": "SAA-07StructuredOutput"
+        },
+        {
+            "type": "java",
+            "name": "Saa08PersistentApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa08PersistentApplication",
+            "projectName": "SAA-08Persistent"
+        },
+        {
+            "type": "java",
+            "name": "Saa09Text2imageApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa09Text2imageApplication",
+            "projectName": "SAA-09Text2image"
+        },
+        {
+            "type": "java",
+            "name": "Saa10Text2voiceApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa10Text2voiceApplication",
+            "projectName": "SAA-10Text2voice"
+        },
+        {
+            "type": "java",
+            "name": "Saa11Embed2vectorApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa11Embed2vectorApplication",
+            "projectName": "SAA-11Embed2vector"
+        },
+        {
+            "type": "java",
+            "name": "Saa12Rag4AiOpsApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa12Rag4AiOpsApplication",
+            "projectName": "SAA-12RAG4AiOps"
+        },
+        {
+            "type": "java",
+            "name": "Saa13ToolCallingApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa13ToolCallingApplication",
+            "projectName": "SAA-13ToolCalling"
+        },
+        {
+            "type": "java",
+            "name": "Saa14LocalMcpServerApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa14LocalMcpServerApplication",
+            "projectName": "SAA-14LocalMcpServer"
+        },
+        {
+            "type": "java",
+            "name": "Saa15LocalMcpClientApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa15LocalMcpClientApplication",
+            "projectName": "SAA-15LocalMcpClient"
+        },
+        {
+            "type": "java",
+            "name": "Saa16ClientCallBaiduMcpServerApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa16ClientCallBaiduMcpServerApplication",
+            "projectName": "SAA-16ClientCallBaiduMcpServer"
+        },
+        {
+            "type": "java",
+            "name": "Saa17BailianRagApplication",
+            "request": "launch",
+            "mainClass": "com.atguigu.study.Saa17BailianRagApplication",
+            "projectName": "SAA-17BailianRAG"
+        }
+    ]
+}
