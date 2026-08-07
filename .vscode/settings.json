@@ -1,5 +1,4 @@
 {
     "java.compile.nullAnalysis.mode": "automatic",
-    "java.configuration.maven.userSettings": "D:\\Tools\\DevTools\\Maven\\apache-maven-3.9.14\\conf\\settings.xml",
-    "java.configuration.maven.globalSettings": ""
+    "java.configuration.maven.userSettings": "D:\\Tools\\DevTools\\Maven\\apache-maven-3.9.14\\conf\\settings.xml"
 }
